@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Merlin Nails & Spa",
+  "description": "A luxury on-demand beauty service platform connecting clients, staff, and management with an AI-powered virtual receptionist for seamless scheduling and luxury service experiences.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

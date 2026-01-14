@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Merlin Nails & Spa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              blush: '#FFD1DC',   // Bright, attractive pink
+              plum: '#481D4D',    // Deep, high-contrast purple for text and buttons
+              gold: '#C5A028',    // Sharper gold
+              cream: '#FEF9F6',   // Bright, clean background
+              white: '#FFFFFF',
+            },
+            fontFamily: {
+              serif: ['Playfair Display', 'serif'],
+              sans: ['Plus Jakarta Sans', 'sans-serif'],
+            },
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #FEF9F6; /* Bright Cream Background */
+        color: #481D4D; /* Deep Plum for text */
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        -webkit-tap-highlight-color: transparent;
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+      }
+      h1, h2, h3, .font-serif {
+        font-family: 'Playfair Display', serif;
+        letter-spacing: -0.02em;
+      }
+      .glass-effect {
+        background: rgba(254, 249, 246, 0.95);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+      }
+      .safe-bottom {
+        padding-bottom: env(safe-area-inset-bottom);
+      }
+      html, body, #root {
+        height: 100%;
+      }
+      /* Centered app container with small margins for a native feel */
+      .app-container {
+        width: 100%;
+        max-width: 480px;
+        margin: 0 auto;
+        min-height: 100vh;
+        background: #FEF9F6;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+      }
+      /* Custom scrollbar for brand feel */
+      ::-webkit-scrollbar {
+        width: 5px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #FEF9F6;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #481D4D;
+        border-radius: 10px;
+      }
+      /* Improved readability for small text */
+      .label-text {
+        font-size: 11px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: #481D4D;
+        opacity: 0.6;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "recharts": "https://esm.sh/recharts@^3.6.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
